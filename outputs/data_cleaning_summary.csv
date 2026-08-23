@@ -1,0 +1,17 @@
+Metric,Value
+Initial Rows,541909.0
+Initial Columns,8.0
+Duplicate Rows Removed,5268.0
+Missing CustomerID Rows,135080.0
+Missing Description Rows,1454.0
+Cancelled Invoice Rows,9288.0
+Rows With Quantity <= 0,10624.0
+Rows With UnitPrice <= 0,2517.0
+Final Rows,392692.0
+Final Columns,15.0
+Rows Removed,149217.0
+Total Revenue,8887208.89
+Total Transactions,18532.0
+Total Customers,4338.0
+Total Products,3665.0
+Total Countries,37.0

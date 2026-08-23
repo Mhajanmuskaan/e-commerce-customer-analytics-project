@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+*.tmp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Optional local files
+*.log

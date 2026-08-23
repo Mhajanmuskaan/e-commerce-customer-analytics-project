@@ -1,0 +1,9 @@
+CustomerSegment,TotalCustomers,total_revenue,average_revenue_per_customer,average_recency_days,average_frequency,average_order_value,customer_share_percent,revenue_share_percent
+Champions,942,5737952.12,6091.24,12.5,11.2,466.51,21.72,64.56
+Loyal Customers,460,910756.69,1979.91,38.45,5.29,333.39,10.6,10.25
+At Risk,465,763252.2,1641.4,139.82,3.82,465.46,10.72,8.59
+Big Spenders,49,411566.69,8399.32,85.49,2.18,5082.46,1.13,4.63
+Hibernating,1058,386624.63,365.43,217.18,1.1,332.31,24.39,4.35
+Other Customers,684,328080.85,479.65,70.61,2.11,255.18,15.77,3.69
+Need Attention,370,206736.27,558.75,51.54,1.85,312.1,8.53,2.33
+New Customers,310,142239.44,458.84,18.1,1.25,360.78,7.15,1.6
